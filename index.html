@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f9fc">
+<title>II PUC Virtual Practical Lab | Karnataka</title>
+<style>
+:root{--ink:#182334;--muted:#637187;--line:#dce4ee;--paper:#fff;--bg:#f5f8fc;--blue:#2457d6;--blue2:#eaf0ff;--green:#16845b;--amber:#98620a;--shadow:0 12px 30px rgba(30,55,90,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial}
+header{background:linear-gradient(120deg,#fff,#edf3ff);border-bottom:1px solid var(--line);padding:28px max(20px,calc((100% - 1120px)/2))}
+.top{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:14px;background:#e7edff;display:grid;place-items:center;font-size:23px}
+h1{font-size:clamp(24px,4vw,36px);line-height:1.15;margin:18px 0 8px;letter-spacing:-.7px}h2{font-size:22px;margin:0 0 8px}h3{font-size:17px;margin:0 0 8px}
+p{margin:7px 0;color:var(--muted)}.wrap{max-width:1120px;margin:auto;padding:22px 20px 60px}
+.pill{display:inline-flex;padding:5px 10px;border-radius:999px;background:#edf2ff;color:#2549a8;font-weight:700;font-size:12px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.tab{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;padding:10px 14px;font-weight:700;cursor:pointer}.tab.active{background:var(--blue);border-color:var(--blue);color:white}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow)}.wide{grid-column:1/-1}
+.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:8px 0 16px}
+label{display:block;font-weight:650;margin:12px 0 5px}input,select,textarea{width:100%;padding:10px 12px;border:1px solid #cbd6e5;border-radius:10px;background:#fff;color:var(--ink);font:inherit}input[type=range]{padding:0;accent-color:var(--blue)}textarea{min-height:90px;resize:vertical}
+button.primary{background:var(--blue);color:white;border:0;border-radius:10px;padding:10px 14px;font-weight:750;cursor:pointer}button.secondary{background:#eef2f8;color:#23334a;border:1px solid var(--line);border-radius:10px;padding:9px 12px;font-weight:700;cursor:pointer}
+.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}.stat{background:#f5f7fb;border:1px solid var(--line);border-radius:12px;padding:12px}.stat b{display:block;font-size:20px}.stat small{color:var(--muted)}
+.note{padding:12px 14px;background:#f0f5ff;border-left:3px solid #6c8de8;border-radius:8px;color:#34496d;margin:12px 0}.warn{background:#fff8e8;border-left-color:#e1a52a;color:#694a10}
+.hidden{display:none!important}.list{padding-left:19px;color:var(--muted)}.list li{margin:6px 0}.formula{background:#f5f7fb;padding:12px;border-radius:10px;font-family:ui-monospace,Consolas,monospace;color:#233b6b;overflow-wrap:anywhere}
+.quizq{padding:12px 0;border-bottom:1px solid var(--line)}.quizq:last-child{border:0}.choice{display:block;text-align:left;width:100%;margin:6px 0;padding:9px 11px;border:1px solid var(--line);background:#fff;border-radius:9px;cursor:pointer}.choice:hover{border-color:var(--blue)}.feedback{font-weight:700;margin-top:6px}
+footer{border-top:1px solid var(--line);padding:22px;text-align:center;color:var(--muted);font-size:13px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}.statrow{grid-template-columns:1fr 1fr}.sectionhead{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><div class="logo">⚗️</div><div><b>II PUC • Karnataka</b><div style="font-size:12px;color:#637187">Physics & Chemistry practical companion</div></div></div>
+  <h1>Your Virtual Practical Lab</h1>
+  <p>Explore concepts, run safe simulations, practise viva questions and prepare your practical record.</p>
+  <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><span class="pill">Physics</span><span class="pill">Chemistry</span><span class="pill">Interactive</span><span class="pill">Mobile friendly</span></div>
+</header>
+<main class="wrap">
+<nav aria-label="Main sections">
+ <button class="tab active" data-tab="home">Overview</button>
+ <button class="tab" data-tab="physics">Physics lab</button>
+ <button class="tab" data-tab="chemistry">Chemistry lab</button>
+ <button class="tab" data-tab="record">Practical record</button>
+ <button class="tab" data-tab="viva">Viva practice</button>
+</nav>
+
+<section id="home" class="panel">
+ <div class="grid">
+  <article class="card"><div class="sectionhead"><h2>🔭 Physics</h2><span class="pill">Simulations</span></div><p>Change values and observe how measurements and formulas behave.</p><ul class="list"><li>Ohm's law — voltage, resistance and current</li><li>Convex lens — object and image distance</li><li>Record observations and write a conclusion</li></ul><button class="primary" onclick="showTab('physics')">Open Physics lab</button></article>
+  <article class="card"><div class="sectionhead"><h2>🧪 Chemistry</h2><span class="pill">Virtual practice</span></div><p>Practise endpoint reading, calculations and observation-based reasoning without handling chemicals.</p><ul class="list"><li>Acid–base titration simulation</li><li>Qualitative analysis reasoning cards</li><li>Balanced equation practice</li></ul><button class="primary" onclick="showTab('chemistry')">Open Chemistry lab</button></article>
+  <article class="card wide"><h2>How to use this lab</h2><ol class="list"><li>Choose a subject from the tabs above.</li><li>Run a simulation and note the displayed readings.</li><li>Use Practical record to prepare a neat write-up.</li><li>Test yourself in Viva practice.</li></ol><div class="note warn"><b>Important:</b> These are learning simulations, not a replacement for your college laboratory or the official practical manual. Carry out real experiments only in your institution under your teacher's supervision. Follow the exact experiment list and record format given by your college.</div></article>
+ </div>
+</section>
+
+<section id="physics" class="panel hidden">
+ <div class="sectionhead"><div><span class="pill">PHYSICS LAB</span><h2 style="margin-top:8px">Interactive experiments</h2><p>Use the controls to explore the relationship between quantities.</p></div></div>
+ <div class="grid">
+  <article class="card">
+   <h3>Experiment 1 · Ohm's law</h3><p>Study the relation between potential difference, current and resistance.</p>
+   <label for="voltage">Potential difference (V): <b id="vOut">6.0 V</b></label><input id="voltage" type="range" min="0" max="12" step=".5" value="6">
+   <label for="resistance">Resistance (Ω): <b id="rOut">3 Ω</b></label><input id="resistance" type="range" min="1" max="12" step="1" value="3">
+   <div class="statrow"><div class="stat"><small>Voltage</small><b id="vStat">6.0 V</b></div><div class="stat"><small>Resistance</small><b id="rStat">3 Ω</b></div><div class="stat"><small>Current</small><b id="iStat">2.00 A</b></div></div>
+   <div class="formula" style="margin-top:12px">I = V / R</div><p id="ohmText">At constant resistance, increasing voltage increases current.</p>
+   <div class="note">Try keeping resistance fixed and changing voltage. Then keep voltage fixed and change resistance.</div>
+  </article>
+  <article class="card">
+   <h3>Experiment 2 · Convex lens</h3><p>Explore the thin-lens equation for a virtual ideal lens.</p>
+   <label for="focal">Focal length (cm): <b id="fOut">10 cm</b></label><input id="focal" type="range" min="5" max="20" step="1" value="10">
+   <label for="object">Object distance (cm): <b id="uOut">30 cm</b></label><input id="object" type="range" min="6" max="80" step="1" value="30">
+   <div class="statrow"><div class="stat"><small>Focal length</small><b id="fStat">10 cm</b></div><div class="stat"><small>Image distance</small><b id="imageStat">15 cm</b></div><div class="stat"><small>Magnification</small><b id="magStat">−0.50</b></div></div>
+   <div class="formula">1/f = 1/v − 1/u &nbsp; (Cartesian sign convention)</div>
+   <p id="lensText"></p>
+   <div class="note">The model assumes a thin ideal lens. Sign convention: object distance u is negative for a real object on the incident-light side.</div>
+  </article>
+  <article class="card wide"><h3>Physics practical write-up checklist</h3><div class="grid">
+   <div><b>Before the experiment</b><ul class="list"><li>Aim and principle</li><li>Apparatus list</li><li>Labelled circuit/ray diagram</li><li>Formula and units</li></ul></div>
+   <div><b>After taking readings</b><ul class="list"><li>Observation table with units</li><li>One sample calculation</li><li>Graph, if required</li><li>Result, precautions and sources of error</li></ul></div>
+  </div></article>
+ </div>
+</section>
+
+<section id="chemistry" class="panel hidden">
+ <div class="sectionhead"><div><span class="pill">CHEMISTRY LAB</span><h2 style="margin-top:8px">Virtual chemistry practice</h2><p>Conceptual simulations only — no real reagents or glassware required.</p></div></div>
+ <div class="grid">
+  <article class="card">
+   <h3>Experiment 1 · Acid–base titration</h3><p>Virtual strong acid–strong base model. Select the delivered volume and observe the idealised pH trend.</p>
+   <label for="titre">Virtual titrant added: <b id="titreOut">0.0 mL</b></label><input id="titre" type="range" min="0" max="30" step=".1" value="0">
+   <div class="statrow"><div class="stat"><small>Volume</small><b id="titreStat">0.0 mL</b></div><div class="stat"><small>Model pH</small><b id="phStat">1.00</b></div><div class="stat"><small>Stage</small><b id="stageStat">Before endpoint</b></div></div>
+   <div class="formula">At equivalence: n(acid) = n(base), for a 1:1 reaction</div>
+   <p id="titrationText">The solution is acidic before the equivalence point.</p>
+   <div class="note">This is a simplified learning model, not experimental data. Actual pH depends on concentrations, temperature and activity effects.</div>
+  </article>
+  <article class="card">
+   <h3>Experiment 2 · Qualitative analysis reasoning</h3><p>Practise interpreting supplied observations. This is a theory exercise, not a wet-lab procedure.</p>
+   <label for="clue">Choose an observation</label>
+   <select id="clue">
+    <option value="white">A white precipitate is reported and dissolves in excess of the stated test reagent.</option>
+    <option value="blue">A blue solution is reported in the observation record.</option>
+    <option value="brown">A reddish-brown precipitate is reported in the observation record.</option>
+   </select>
+   <div class="note" id="clueAnswer">Several ions can give white precipitates. Use the full sequence of confirmatory observations from your prescribed practical manual; one clue alone is not enough.</div>
+   <p><b>Exam habit:</b> State the observation first, then the inference, and avoid guessing an ion from colour alone.</p>
+  </article>
+  <article class="card wide">
+   <h3>Chemistry record checklist</h3><div class="grid">
+    <div><b>For volumetric analysis</b><ul class="list"><li>Aim and reaction equation</li><li>Indicator and endpoint colour change</li><li>Burette/pipette readings as instructed</li><li>Concordant readings and calculation</li></ul></div>
+    <div><b>For qualitative analysis</b><ul class="list"><li>Record each supplied observation</li><li>Separate observation from inference</li><li>Write the relevant balanced equation</li><li>Give the final result with evidence</li></ul></div>
+   </div>
+   <div class="note warn">Do not perform chemical tests from this website. Real chemical work must follow your teacher's instructions, your college's risk controls and the official practical manual.</div>
+  </article>
+ </div>
+</section>
+
+<section id="record" class="panel hidden">
+ <div class="sectionhead"><div><span class="pill">PRACTICAL RECORD</span><h2 style="margin-top:8px">Build a write-up</h2><p>Fill in your own observations from a teacher-supervised practical.</p></div></div>
+ <div class="card">
+  <label for="subject">Subject</label><select id="subject"><option>Physics</option><option>Chemistry</option></select>
+  <label for="expname">Experiment name</label><input id="expname" placeholder="e.g. To verify Ohm's law">
+  <label for="aim">Aim</label><textarea id="aim" placeholder="Write the aim..."></textarea>
+  <label for="principle">Principle / theory</label><textarea id="principle" placeholder="Write the principle and formula..."></textarea>
+  <label for="apparatus">Apparatus / materials (as prescribed)</label><textarea id="apparatus" placeholder="List the items specified by your teacher..."></textarea>
+  <label for="observations">Observations and readings</label><textarea id="observations" placeholder="Enter your actual supervised-lab readings, with units..."></textarea>
+  <label for="calculation">Calculation / equations</label><textarea id="calculation" placeholder="Show one sample calculation or balanced equation..."></textarea>
+  <label for="result">Result</label><textarea id="result" placeholder="Write the result..."></textarea>
+  <label for="precautions">Precautions / sources of error</label><textarea id="precautions" placeholder="Write the precautions taught in your lab..."></textarea>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><button class="primary" onclick="printRecord()">Print / Save as PDF</button><button class="secondary" onclick="clearRecord()">Clear fields</button></div>
+  <p style="font-size:12px">Your record is not uploaded anywhere. Use Print → Save as PDF in your browser to keep a copy.</p>
+ </div>
+</section>
+
+<section id="viva" class="panel hidden">
+ <div class="sectionhead"><div><span class="pill">VIVA PRACTICE</span><h2 style="margin-top:8px">Quick concept check</h2><p>Choose an answer to get immediate feedback.</p></div></div>
+ <div class="card" id="quizCard"><div id="quizArea"></div><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px"><span id="score" style="color:var(--muted)">Question 1 of 8</span><button class="primary" id="nextQ" onclick="nextQuestion()" disabled>Next question</button></div></div>
+</section>
+</main>
+<footer>Made as a study companion for Karnataka II PUC learners · Verify experiment titles and formats with your college's current practical manual.</footer>
+<script>
+function showTab(id){document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('hidden',p.id!==id));document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
+function updateOhm(){let v=+voltage.value,r=+resistance.value,i=v/r;vOut.textContent=v.toFixed(1)+' V';rOut.textContent=r+' Ω';vStat.textContent=v.toFixed(1)+' V';rStat.textContent=r+' Ω';iStat.textContent=i.toFixed(2)+' A';ohmText.textContent=`For R = ${r} Ω, I = ${v.toFixed(1)} / ${r} = ${i.toFixed(2)} A. The current changes in direct proportion to voltage when resistance is constant.`}
+voltage.oninput=updateOhm;resistance.oninput=updateOhm;updateOhm();
+function updateLens(){let f=+focal.value,u=-(+object.value);let denom=1/f+1/u;let v=1/denom;let m=v/u;fOut.textContent=f+' cm';uOut.textContent=Math.abs(u)+' cm';fStat.textContent=f+' cm';imageStat.textContent=Number.isFinite(v)?v.toFixed(2)+' cm':'At infinity';magStat.textContent=Number.isFinite(m)?m.toFixed(2):'—';lensText.textContent= Math.abs(u)>f?`The image is real and inverted. Calculated v = ${v.toFixed(2)} cm; magnification m = ${m.toFixed(2)}.`:`The object is inside the focal length, so the image is virtual and erect. Calculated v = ${v.toFixed(2)} cm; magnification m = ${m.toFixed(2)}.`}
+focal.oninput=updateLens;object.oninput=updateLens;updateLens();
+function updateTitration(){let x=+titre.value;let pH;if(x<15){let excess=15-x;pH=Math.max(1,Math.min(6,1+Math.log10(15/excess)*.7))}else if(x===15){pH=7}else{let excess=x-15;pH=Math.min(13,8+Math.log10(15/excess)*.7)}let stage=x<14.8?'Before endpoint':x<=15.2?'Near equivalence point':'After endpoint';titreOut.textContent=x.toFixed(1)+' mL';titreStat.textContent=x.toFixed(1)+' mL';phStat.textContent=pH.toFixed(2);stageStat.textContent=stage;titrationText.textContent=x<14.8?'Acid remains in excess in this idealised model.':x<=15.2?'The model is at or very close to the equivalence point. For a strong acid–strong base titration at 25°C, the ideal equivalence pH is about 7.':'Titrant is in excess in this idealised model.'}
+titre.oninput=updateTitration;updateTitration();
+clue.onchange=()=>{let t={white:'Several ions can give white precipitates. Use the full sequence of confirmatory observations from your prescribed practical manual; one clue alone is not enough.',blue:'A blue colour can be associated with more than one species or condition. Use the complete observation sequence and the prescribed confirmatory test before making an inference.',brown:'A reddish-brown precipitate may suggest a familiar ion in some school-level tests, but colour alone is not sufficient. Support the inference with the complete prescribed observations.'};clueAnswer.textContent=t[clue.value]};
+function printRecord(){let fields=['subject','expname','aim','principle','apparatus','observations','calculation','result','precautions'];let labels=['Subject','Experiment','Aim','Principle / theory','Apparatus / materials','Observations and readings','Calculation / equations','Result','Precautions / sources of error'];let body=fields.map((id,i)=>`<h3>${labels[i]}</h3><p>${escapeHtml(document.getElementById(id).value).replace(/\n/g,'<br>')||'—'}</p>`).join('');let w=window.open('','_blank');w.document.write(`<html><head><title>Practical record</title><style>body{font:15px Arial;max-width:800px;margin:40px auto;color:#182334}h1{font-size:24px}h3{margin-top:24px;border-bottom:1px solid #ddd;padding-bottom:5px}p{white-space:normal}</style></head><body><h1>II PUC Practical Record</h1>${body}</body></html>`);w.document.close();w.focus();w.print()}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function clearRecord(){if(confirm('Clear all record fields?'))document.querySelectorAll('#record input,#record textarea').forEach(x=>x.value='')}
+const questions=[
+ {q:'Which law relates current to potential difference at constant temperature?',a:['Faraday’s law','Ohm’s law','Snell’s law','Hooke’s law'],c:1,e:'Ohm’s law states that V is proportional to I when physical conditions remain constant.'},
+ {q:'What is the SI unit of resistance?',a:['Ampere','Volt','Ohm','Watt'],c:2,e:'Resistance is measured in ohms (Ω).'},
+ {q:'For a real object beyond the focal point of a convex lens, the image is generally…',a:['Virtual and erect','Real and inverted','Always at infinity','Same side as object'],c:1,e:'A convex lens forms a real, inverted image when the object is beyond its focal point.'},
+ {q:'At the equivalence point of a 1:1 acid–base titration…',a:['Moles of acid equal moles of base','Volumes must always be equal','pH is always 1','No reaction has occurred'],c:0,e:'For a 1:1 reaction, the reacting mole amounts are equal at equivalence.'},
+ {q:'What should be written separately in qualitative analysis?',a:['Observation and inference','Only the final guess','Only the colour','Only the apparatus'],c:0,e:'Record what is observed separately from the conclusion inferred from it.'},
+ {q:'What does a balanced chemical equation conserve?',a:['Colour','Number of atoms of each element','Temperature','Volume in all cases'],c:1,e:'Atoms of each element are conserved in a chemical reaction.'},
+ {q:'Which quantity is the slope of a V–I graph when V is on the y-axis?',a:['Current','Resistance','Power','Charge'],c:1,e:'From V = IR, the slope ΔV/ΔI is resistance.'},
+ {q:'What is the approximate ideal pH at equivalence for a strong acid–strong base titration at 25°C?',a:['1','5','7','14'],c:2,e:'For the ideal strong acid–strong base case, the equivalence solution is approximately neutral.'}
+];let qi=0,answered=false;
+function renderQ(){answered=false;let q=questions[qi];quizArea.innerHTML=`<h3>${qi+1}. ${q.q}</h3>`+q.a.map((a,i)=>`<button class="choice" onclick="answerQ(${i})">${String.fromCharCode(65+i)}. ${a}</button>`).join('')+'<div class="feedback" id="feedback"></div>';score.textContent=`Question ${qi+1} of ${questions.length}`;nextQ.disabled=true;nextQ.textContent=qi===questions.length-1?'Restart quiz':'Next question'}
+function answerQ(i){if(answered)return;answered=true;let q=questions[qi];let f=document.getElementById('feedback');f.style.color=i===q.c?'#16845b':'#a15d00';f.textContent=(i===q.c?'Correct. ':'Not quite. ')+q.e;document.querySelectorAll('.choice').forEach((b,j)=>{if(j===q.c)b.style.borderColor='#16845b'});nextQ.disabled=false}
+function nextQuestion(){if(qi===questions.length-1)qi=0;else qi++;renderQ()}renderQ();
+</script>
+</body></html>
